@@ -11,16 +11,17 @@ I lead engineering teams that ship mobile, web and backend products. I started a
 
 I built a mobile team from zero: hired six engineers, set up squads and career paths, and grew engineers into senior and lead roles. Today I lead four mobile engineers and coordinate the QC, backend and DevOps squads around them.
 
-I've worked in regulated settings (PCI DSS, SOC 2, SAMA, CMMI Level 4) on banking and investment platforms in Egypt and Saudi Arabia, and on a national e-learning platform with 5M+ downloads.
+I've run releases under banking and government security rules (PCI DSS, SOC 2, SAMA, CMMI Level 4), and delivered apps used by millions of people in Egypt and Saudi Arabia.
 
 ## Selected work
 
-- **Digital banking platform revamp** · 1.5M users expected. Leading technical delivery for a leading Egyptian bank. In development.
+- **Digital banking platform revamp** · 1.5M users expected. Leading technical delivery for a leading Egyptian bank.
 - **Investment platform** · two institutions, SAMA-regulated. Flutter and web apps for two Saudi financial institutions: trading, portfolios and live market data.
 - **White-label loyalty platform** · about 300K users. Five enterprise brands on one platform; a new brand goes live in 1–2 months.
 - **National e-learning platform** · 5M+ downloads. Every school grade, offline-first, with live channels and video lessons.
 - **HR SaaS mobile app** · 80+ business clients. Face-recognition and GPS attendance.
-- Also: a national tourism app with 360° virtual tours and offline maps, and an offline-first savings and loan app.
+- **National tourism app** · national launch. Government app with 360° virtual tours and offline maps.
+- **Financial inclusion app** · offline-first. Savings and loan app built for low connectivity.
 
 ## How my teams ship
 
@@ -36,7 +37,16 @@ I've worked in regulated settings (PCI DSS, SOC 2, SAMA, CMMI Level 4) on bankin
 - **Web and backend:** .NET Core, Node.js, React, Next.js, PostgreSQL, Firebase
 - **Delivery:** Jenkins, GitHub Actions, Fastlane, Docker, AWS
 
-Most of my work is in private client repositories, so there is little public code here.
+## Activity
+
+Most of my day-to-day work lives in private client repositories, so the graph below shows the rhythm rather than the code.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedNassar16/MohamedNassar16/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/MohamedNassar16/MohamedNassar16/output/github-snake.svg" alt="Contribution graph eaten by a snake">
+  </picture>
+</p>
 
 ## Freelance
 
