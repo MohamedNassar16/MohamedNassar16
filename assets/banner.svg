@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Mohamed Nassar, Engineering Manager and Head of Mobile. Open to EM roles and available for freelance.">
+<style>
+.n{font:300 66px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#fff}
+.r{font:400 27px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#8fd3ff}
+.t{font:400 19px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#a9c3dc}
+.p{font:600 17px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#fff}
+.s{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#a9c3dc}
+.c{animation:g 3.2s ease-in-out infinite}
+@keyframes g{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a2540"/><stop offset="1" stop-color="#0d3157"/></linearGradient>
+<linearGradient id="ph" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#143e68"/><stop offset="1" stop-color="#0b2846"/></linearGradient>
+<clipPath id="clip"><rect width="1280" height="360" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1280" height="360" fill="url(#bg)"/>
+<circle cx="1010" cy="190" r="300" fill="#0e3359"/>
+<circle cx="1010" cy="190" r="205" fill="#113b66"/>
+
+<!-- web: browser window with an activity grid -->
+<rect x="770" y="70" width="300" height="190" rx="12" fill="#0b2846" stroke="#2f6f9e" stroke-width="2"/>
+<circle cx="790" cy="88" r="4" fill="#ff5c8a"/><circle cx="805" cy="88" r="4" fill="#8fd3ff"/><circle cx="820" cy="88" r="4" fill="#5fb0e6"/>
+<rect x="842" y="81" width="186" height="14" rx="7" fill="#143a5e"/>
+<line x1="770" y1="104" x2="1070" y2="104" stroke="#1d4268" stroke-width="2"/>
+<rect x="786" y="118" width="58" height="10" rx="5" fill="#2f6f9e"/>
+<rect x="786" y="138" width="44" height="8" rx="4" fill="#1d4268"/><rect x="786" y="154" width="52" height="8" rx="4" fill="#1d4268"/><rect x="786" y="170" width="36" height="8" rx="4" fill="#1d4268"/>
+<rect x="862" y="118" width="110" height="10" rx="5" fill="#8fd3ff"/>
+<rect x="862" y="150" width="14" height="14" rx="3" fill="#143a5e"/><rect x="880" y="150" width="14" height="14" rx="3" fill="#143a5e"/><rect x="898" y="150" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="916" y="150" width="14" height="14" rx="3" fill="#143a5e"/><rect x="934" y="150" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="952" y="150" width="14" height="14" rx="3" fill="#5fb0e6"/><rect x="970" y="150" width="14" height="14" rx="3" fill="#8fd3ff"/><rect x="988" y="150" width="14" height="14" rx="3" fill="#ff5c8a" class="c" style="animation-delay:0.0s"/><rect x="862" y="168" width="14" height="14" rx="3" fill="#143a5e"/><rect x="880" y="168" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="898" y="168" width="14" height="14" rx="3" fill="#143a5e"/><rect x="916" y="168" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="934" y="168" width="14" height="14" rx="3" fill="#5fb0e6"/><rect x="952" y="168" width="14" height="14" rx="3" fill="#8fd3ff"/><rect x="970" y="168" width="14" height="14" rx="3" fill="#ff5c8a" class="c" style="animation-delay:0.8s"/><rect x="988" y="168" width="14" height="14" rx="3" fill="#8fd3ff"/><rect x="862" y="186" width="14" height="14" rx="3" fill="#143a5e"/><rect x="880" y="186" width="14" height="14" rx="3" fill="#143a5e"/><rect x="898" y="186" width="14" height="14" rx="3" fill="#143a5e"/><rect x="916" y="186" width="14" height="14" rx="3" fill="#5fb0e6"/><rect x="934" y="186" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="952" y="186" width="14" height="14" rx="3" fill="#8fd3ff"/><rect x="970" y="186" width="14" height="14" rx="3" fill="#ff5c8a" class="c" style="animation-delay:1.6s"/><rect x="988" y="186" width="14" height="14" rx="3" fill="#ff5c8a" class="c" style="animation-delay:2.4000000000000004s"/><rect x="862" y="204" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="880" y="204" width="14" height="14" rx="3" fill="#143a5e"/><rect x="898" y="204" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="916" y="204" width="14" height="14" rx="3" fill="#143a5e"/><rect x="934" y="204" width="14" height="14" rx="3" fill="#5fb0e6"/><rect x="952" y="204" width="14" height="14" rx="3" fill="#5fb0e6"/><rect x="970" y="204" width="14" height="14" rx="3" fill="#8fd3ff"/><rect x="988" y="204" width="14" height="14" rx="3" fill="#ff5c8a" class="c" style="animation-delay:0.0s"/><rect x="862" y="222" width="14" height="14" rx="3" fill="#143a5e"/><rect x="880" y="222" width="14" height="14" rx="3" fill="#143a5e"/><rect x="898" y="222" width="14" height="14" rx="3" fill="#143a5e"/><rect x="916" y="222" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="934" y="222" width="14" height="14" rx="3" fill="#2f6f9e"/><rect x="952" y="222" width="14" height="14" rx="3" fill="#8fd3ff"/><rect x="970" y="222" width="14" height="14" rx="3" fill="#5fb0e6"/><rect x="988" y="222" width="14" height="14" rx="3" fill="#8fd3ff"/>
+
+<!-- delivery pipeline that ships into the phone -->
+<line x1="780" y1="300" x2="1040" y2="300" stroke="#2f6f9e" stroke-width="3"/><circle cx="780" cy="300" r="9" fill="#0a2540" stroke="#8fd3ff" stroke-width="2.5"/><text x="780" y="334" text-anchor="middle" class="s">Plan</text><circle cx="857" cy="300" r="9" fill="#0a2540" stroke="#8fd3ff" stroke-width="2.5"/><text x="857" y="334" text-anchor="middle" class="s">Build</text><circle cx="934" cy="300" r="9" fill="#0a2540" stroke="#8fd3ff" stroke-width="2.5"/><text x="934" y="334" text-anchor="middle" class="s">Test</text><circle cx="1010" cy="300" r="11" fill="#ff5c8a" stroke="#ff5c8a" stroke-width="2.5" class="c"/><text x="1010" y="334" text-anchor="middle" class="s">Ship</text>
+
+<!-- mobile: phone -->
+<rect x="1040" y="96" width="130" height="232" rx="22" fill="url(#ph)" stroke="#8fd3ff" stroke-width="2.5"/>
+<rect x="1087" y="107" width="36" height="6" rx="3" fill="#8fd3ff" opacity=".6"/>
+<rect x="1054" y="126" width="102" height="52" rx="9" fill="#ff5c8a"/>
+<rect x="1064" y="139" width="52" height="7" rx="3.5" fill="#fff"/><rect x="1064" y="154" width="32" height="7" rx="3.5" fill="#fff" opacity=".65"/>
+<rect x="1054" y="188" width="47" height="44" rx="9" fill="#2f6f9e"/><rect x="1109" y="188" width="47" height="44" rx="9" fill="#5fb0e6"/>
+<rect x="1054" y="244" width="102" height="9" rx="4.5" fill="#1d4268"/><rect x="1054" y="260" width="74" height="9" rx="4.5" fill="#1d4268"/><rect x="1054" y="276" width="90" height="9" rx="4.5" fill="#1d4268"/>
+<rect x="1085" y="310" width="40" height="5" rx="2.5" fill="#8fd3ff" opacity=".7"/>
+
+<!-- team -->
+<rect x="1068" y="26" width="124" height="44" rx="22" fill="#0b2846" stroke="#2f6f9e" stroke-width="2"/>
+<circle cx="1094" cy="48" r="13" fill="#8fd3ff" stroke="#0b2846" stroke-width="3"/><circle cx="1118" cy="48" r="13" fill="#5fb0e6" stroke="#0b2846" stroke-width="3"/><circle cx="1142" cy="48" r="13" fill="#ff5c8a" stroke="#0b2846" stroke-width="3"/><circle cx="1166" cy="48" r="13" fill="#2f6f9e" stroke="#0b2846" stroke-width="3"/>
+
+<text x="64" y="132" class="n">Mohamed Nassar</text>
+<text x="66" y="178" class="r">Engineering Manager · Head of Mobile</text>
+<text x="66" y="220" class="t">I build engineering teams and ship mobile, web and</text>
+<text x="66" y="248" class="t">backend products · 11+ years · Cairo, Egypt</text>
+<g transform="translate(66 280)">
+<rect width="184" height="40" rx="20" fill="#ff5c8a"/><text x="92" y="26" text-anchor="middle" class="p">Open to EM roles</text>
+<rect x="196" y="1" width="222" height="38" rx="19" fill="none" stroke="#8fd3ff" stroke-width="1.5"/><text x="307" y="26" text-anchor="middle" class="p">Available for freelance</text>
+</g>
+</g>
+</svg>
