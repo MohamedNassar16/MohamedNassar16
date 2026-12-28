@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Mohamed Nassar, Engineering Manager and Head of Mobile. Open to EM roles and available for freelance." width="100%">
+  <img src="assets/banner.svg" alt="Mohamed Nassar, engineering leader across mobile, web and backend" width="100%">
 </p>
 
 <p align="center">
@@ -7,72 +7,55 @@
   <a href="mailto:mnassardv@gmail.com"><img src="https://img.shields.io/badge/Email-mnassardv%40gmail.com-ff5c8a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## Hi, I'm Mohamed 👋
+I lead engineering teams that ship mobile, web and backend products. I started as an Android developer in 2015, have led teams since 2019, and still write code about half the time.
 
-I lead engineering teams that ship mobile, web and backend products. I started as an Android developer in 2015, moved into leading teams in 2019, and still write code about half the time.
+I built a mobile team from zero: hired six engineers, set up squads and career paths, and grew engineers into senior and lead roles. Today I lead four mobile engineers and coordinate the QC, backend and DevOps squads around them.
 
-I've built a mobile team from zero, run releases under banking and government security rules (PCI DSS, SOC 2, SAMA, CMMI Level 4), and delivered apps used by millions of people in Egypt and Saudi Arabia.
+I've worked in regulated settings (PCI DSS, SOC 2, SAMA, CMMI Level 4) on banking and investment platforms in Egypt and Saudi Arabia, and on a national e-learning platform with 5M+ downloads.
 
-### How I can help
+## Selected work
 
-**Hiring an engineering leader?** I build and grow teams: hiring, career paths, squads, sprint planning across teams, and release pipelines that pass strict quality gates.
+- **Digital banking platform revamp** · 1.5M users expected. Leading technical delivery for a leading Egyptian bank. In development.
+- **Investment platform** · two institutions, SAMA-regulated. Flutter and web apps for two Saudi financial institutions: trading, portfolios and live market data.
+- **White-label loyalty platform** · about 300K users. Five enterprise brands on one platform; a new brand goes live in 1–2 months.
+- **National e-learning platform** · 5M+ downloads. Every school grade, offline-first, with live channels and video lessons.
+- **HR SaaS mobile app** · 80+ business clients. Face-recognition and GPS attendance.
+- Also: a national tourism app with 360° virtual tours and offline maps, and an offline-first savings and loan app.
 
-**Need a freelance hand?** I take on focused work such as:
+## How my teams ship
 
-- Flutter apps from first commit to the app stores
-- Mobile architecture reviews (Clean Architecture, white-label and multi-brand setups)
-- CI/CD for mobile with Fastlane, Jenkins or GitHub Actions
-- Technical leadership for a small team or a client project
+- **Shared standards.** Clean Architecture and test-driven development are the team default.
+- **Gated releases.** Builds go through CI/CD (Jenkins, GitHub Actions, Fastlane) with quality gates that have met banking-regulator and enterprise client standards.
+- **One codebase, many brands.** A shared architecture with reusable components, so a new brand launches in 1–2 months.
+- **Eyes on production.** Crash and usage monitoring with Crashlytics and Amplitude guide what we fix next.
+- **Planning together.** Joint sprint planning across mobile, backend, QC and DevOps, with dependencies and releases coordinated across squads.
 
-### Selected work
+## Tools
 
-| Work | What it is | Scale |
-|---|---|---|
-| **White-label loyalty platform** | Loyalty apps for five enterprise brands on one platform. New brand live in 1–2 months | ~300K users |
-| **Digital banking platform revamp** | Leading technical delivery for a leading Egyptian bank | 1.5M users expected |
-| **Investment platform** | Multi-brand Flutter + web platform for two Saudi financial institutions: trading, portfolios, live market data | SAMA-regulated |
-| **National e-learning platform** | Government e-learning apps for every school grade, offline-first, with live channels and video lessons | 5M+ downloads |
-| **National tourism app** | Government app with 360° virtual tours and offline maps | National launch |
-| **Financial inclusion app** | Savings and loan app for village savings groups, built for low connectivity | Offline-first |
-| **HR SaaS mobile app** | Face-recognition and GPS attendance for a B2B HR product | 80+ business clients |
+- **Mobile:** Flutter, Dart, Kotlin, Swift, Android SDK
+- **Web and backend:** .NET Core, Node.js, React, Next.js, PostgreSQL, Firebase
+- **Delivery:** Jenkins, GitHub Actions, Fastlane, Docker, AWS
 
-### Tools I use
+Most of my work is in private client repositories, so there is little public code here.
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Core">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Fastlane-00F200?style=flat-square&logo=fastlane&logoColor=black" alt="Fastlane">
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
-</p>
+## Freelance
 
-### Activity
+I also take freelance work, in four shapes:
 
-Most of my day-to-day work lives in private client repositories, so the graph below shows the rhythm rather than the code.
+- **Build:** a Flutter app for iPhone and Android, from idea to the app stores.
+- **Review:** I go through an existing app and tell you, in plain language, what is risky and what to fix first.
+- **Release setup:** automated builds, tests and store releases for your mobile app.
+- **Lead:** part-time technical lead for your team or agency: planning, code quality and releases.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedNassar16/MohamedNassar16/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/MohamedNassar16/MohamedNassar16/output/github-snake.svg" alt="Contribution graph eaten by a snake">
-  </picture>
-</p>
+To start, email [mnassardv@gmail.com](mailto:mnassardv@gmail.com) with what you want to build, where it stands today and your timeline. I'll tell you whether I can help and what the first step would be.
 
-### Background
+## Background
 
 - MBA, Arab Academy for Science, Technology & Maritime Transport (2025)
 - B.Sc. Computer Science, October University (2015)
 - Google Project Management Professional Certificate · AWS Solutions Architect – Professional in progress
 - Arabic (native) · English (fluent)
 
-<p align="center"><sub>Based in Cairo · open to remote work and relocation · happy to talk: <a href="mailto:mnassardv@gmail.com">mnassardv@gmail.com</a></sub></p>
+## Contact
+
+Hiring for an engineering leadership role? Message me on [LinkedIn](https://www.linkedin.com/in/mohamed-nassar-602955106/) or by email. I'm based in Cairo and open to remote work and relocation.
